@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Tiyasha Dasgupta
 
-<!--
-**TiyashaDasgupta05/TiyashaDasgupta05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring SOC L1 Analyst building toward Incident Response.
+Currently practicing unguided alert triage, phishing investigation, and log analysis.
 
-Here are some ideas to get you started:
+## Current Focus
+- SOC L1 alert triage with LetsDefend
+- Phishing and email security
+- Log analysis and incident response fundamentals
+- Preparing for Mitacs 2028 applied cybersecurity research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- SOC L1 Triage Notes - in progress, unguided LetsDefend cases
+- Mini-SOAR Log Analyzer - planned
+- IR Playbooks - planned
+
+## Job Simulations
+| Simulation | Issuer | Date | Skills Practiced |
+|---|---|---|---|
+| Cyber Job Simulation | Deloitte Australia via Forage | Dec 2026 | Web activity log review, identifying suspicious activity, tracing data breach source, incident response |
+| Cybersecurity Job Simulation | Mastercard via Forage | Dec 2026 | Phishing simulation design, analysing results, identifying at-risk teams, security awareness |
+
+## Links
+- LinkedIn: https://www.linkedin.com/in/tiyasha-dasgupta-td549
