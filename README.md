@@ -4,14 +4,15 @@ Aspiring SOC L1 Analyst building toward Incident Response.
 Currently practicing unguided alert triage, phishing investigation, and log analysis.
 
 ## Current Focus
+- Building a Wazuh Mini-SOC with custom detection rules
 - SOC L1 alert triage with LetsDefend
 - Phishing and email security
 - Log analysis and incident response fundamentals
 - Preparing for Mitacs 2028 applied cybersecurity research
 
 ## Projects
+- [Wazuh Mini-SOC](https://github.com/TiyashaDasgupta05/wazuh-mini-soc) - in progress, custom SIEM detection rules and alert triage
 - SOC L1 Triage Notes - in progress, unguided LetsDefend cases
-- Mini-SOAR Log Analyzer - planned
 - IR Playbooks - planned
 
 ## Job Simulations
